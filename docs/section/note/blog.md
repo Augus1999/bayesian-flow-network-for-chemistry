@@ -1,4 +1,4 @@
-[07/12/2026] I am going to relesae the last version then close this project in January. It looks that no one cares anything not from a famous lab, so it's better to stop putting any effort to meaningless development.
+[07/12/2026] I am going to release the last version then close this project in January. It looks that no one cares anything not from a famous lab, so it's better to stop putting any effort to meaningless development.
 
 [17/07/2026] Almost one year after finishing the manuscript, [our second paper](https://doi.org/10.1186/s13321-026-01248-9) finally got published in J. Cheminform partially because we finally had enough funding to pay the disconuted APC. Research in interdisciplinary areas seem extremely hard to get funded in Japan, but anyway I'm going to leave research position so it won't be relvant soon.
 
