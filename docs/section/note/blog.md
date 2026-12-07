@@ -1,3 +1,5 @@
+[07/12/2026] I am going to relesae the last version then close this project on January. It looks that no one cares anything not from a famous lab, so it's better to stop putting any effort to meaningless development.
+
 [17/07/2026] Almost one year after finishing the manuscript, [our second paper](https://doi.org/10.1186/s13321-026-01248-9) finally got published in J. Cheminform partially because we finally had enough funding to pay the disconuted APC. Research in interdisciplinary areas seem extremely hard to get funded in Japan, but anyway I'm going to leave research position so it won't be relvant soon.
 
 [14/03/2026] I planned to add a continuous BFN model to transform SMILES strings to their corresponding 3-dimensional conformations. After some experiments, I found, however, using a MLFF model instead was lighter, easier to implement, and more feasible. I choose to employ a slightly modified [PAINN](https://proceedings.mlr.press/v139/schutt21a.html) as it is efficient, as shown in several works, compared with other larger and more complex models, which is included in v3.0.0.

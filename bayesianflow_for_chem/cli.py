@@ -144,6 +144,11 @@ madmadmadmadmadmadmadmadmadmadmadmadmadmadmad
 """
 
 _END_MESSAGE = r"""
+----------------------------------------------------------------
+We should claim the right to suppress intolerant ideologies
+if necessary even by force.
+                        -- Karl Popper --
+----------------------------------------------------------------                        
 This is the end of the program, not with a bang but a whimper.
 If you find this project helpful, please cite us:
 1. N. Tao, and M. Abe, J. Chem. Inf. Model., 2025, 65, 1178-1187.
