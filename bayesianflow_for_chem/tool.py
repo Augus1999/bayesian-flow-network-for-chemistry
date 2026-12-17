@@ -291,10 +291,8 @@ def split_dataset(
         split_ratio[0] / (m := sum(split_ratio)),
         split_ratio[1] / m,
     )
-    train_idx, test_idx = (
-        int(data_len * train_ratio),
-        int(data_len * test_ratio) + train_idx,
-    )
+    train_idx = int(data_len * train_ratio)
+    test_idx = int(data_len * test_ratio) + train_idx
     if method == "random":
         random.shuffle(raw_data)
         train_set = raw_data[:train_idx]
