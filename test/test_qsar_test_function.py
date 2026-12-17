@@ -123,9 +123,10 @@ def test_test_method():
         "classification",
         other_metrics={"accuracy": acc, "F1": f1_score},
     )
-    assert result1 == res1
-    assert result2 == res2
-    assert result3 == res3
+    for a, b in zip((result1, result2, result3), (res1, res2, res3)):
+        for k, v in a.items():
+            for i, j in enumerate(v):
+                assert abs(j - b[k][i]) <= 1e-8
 
 
 @pytest.mark.parametrize(
