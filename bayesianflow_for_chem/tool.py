@@ -287,9 +287,14 @@ def split_dataset(
             smiles_idx.append(key)
     assert (n_smi := len(smiles_idx)) > 0, "No SMILES were found!"
     data_len = len(raw_data)
-    train_ratio = split_ratio[0] / (m := sum(split_ratio))
-    test_ratio = sum(split_ratio[:2]) / m
-    train_idx, test_idx = int(data_len * train_ratio), int(data_len * test_ratio)
+    train_ratio, test_ratio = (
+        split_ratio[0] / (m := sum(split_ratio)),
+        split_ratio[1] / m,
+    )
+    train_idx, test_idx = (
+        int(data_len * train_ratio),
+        int(data_len * test_ratio) + train_idx,
+    )
     if method == "random":
         random.shuffle(raw_data)
         train_set = raw_data[:train_idx]

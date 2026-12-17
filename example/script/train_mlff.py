@@ -3,6 +3,7 @@
 """
 An example of training a MLFF.
 """
+
 import os
 import datetime
 from pathlib import Path
@@ -25,6 +26,8 @@ lightning_model_hparam = {
     "lr_warmup_step": 10000,
     "max_lr": 1e-3,
     "ema_alpha": 0.1,  # EMA alpha value
+    "energy_factor": 1e-6,  # loss = energy_factor * energy_loss + \
+    #                                (1 - energy_factor) * forces_loss
 }
 
 model = PAINN(cutoff_radius=5.0, max_neighbour=15)

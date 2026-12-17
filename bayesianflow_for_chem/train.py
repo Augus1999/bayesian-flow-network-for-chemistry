@@ -28,6 +28,8 @@ DEFAULT_GNN_HPARAM = {
     "lr_warmup_step": 10000,
     "max_lr": 1e-3,
     "ema_alpha": 0.1,  # EMA alpha value
+    "energy_factor": 1e-6,  # loss = energy_factor * energy_loss + \
+    #                                (1 - energy_factor) * forces_loss
 }
 DEFAULT_REGRESSOR_HPARAM = {
     "mode": (_mode := "regression"),
@@ -440,6 +442,7 @@ class GNN(LightningModule):
         self, loss_dict: Dict[str, Tensor], mode: Literal["train", "val"], n_b: int
     ) -> Optional[Tensor]:
         b = 1 - (a := self.hparams.ema_alpha)
+        d = 1 - (c := self.hparams.energy_factor)
         scalar_loss = loss_dict["scalar"]
         vector_loss = loss_dict["vector"]
         if (
@@ -450,7 +453,8 @@ class GNN(LightningModule):
         else:
             scalar_loss = a * scalar_loss + b * getattr(self, name_)
             setattr(self, name_, scalar_loss.item())
-        loss = 0.05 * scalar_loss + 0.95 * vector_loss
+        # loss = 0.05 * scalar_loss + 0.95 * vector_loss
+        loss = c * scalar_loss + d * vector_loss
         if mode == "train":
             self.log("vector_loss", vector_loss.item(), batch_size=n_b)
             return loss
