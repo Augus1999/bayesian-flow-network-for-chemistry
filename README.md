@@ -6,6 +6,8 @@
 
 This is the repository of the PyTorch implementation of ChemBFN model.
 
+__Both authors have left Hiroshima University. Do not expect any reply from__ _hiroshima-u.ac.jp_ __addresses.__
+
 ### Build State
 
 [![PyPI](https://img.shields.io/pypi/v/bayesianflow-for-chem?color=5d9bff)](https://pypi.org/project/bayesianflow-for-chem/)

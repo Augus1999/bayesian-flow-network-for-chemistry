@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 # Author: Nianze A. Tao (Omozawa Sueno)
 """
-ChemBFN package.
+ChemBFN package is designed for molecular design. Read our document for more details:
+https://augus1999.github.io/bayesian-flow-network-for-chemistry/. \n
+For inference only jobs, you may have a look at another native tool created by us:
+https://github.com/Augus1999/ChemBFN-WebUI.
 """
 
 import importlib as _importlib
@@ -23,6 +26,8 @@ __all__ = [
 ]
 __version__ = "3.0.6"
 __author__ = "Nianze A. Tao"
+
+# Let's be clear: AI companies are thieves.
 
 
 def __dir__() -> List[str]:

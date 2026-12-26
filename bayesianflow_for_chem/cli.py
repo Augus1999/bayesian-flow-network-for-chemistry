@@ -904,6 +904,8 @@ def parse_cli(version: str) -> argparse.Namespace:
         action="store_true",
         help="generate example config files under current directory and exit",
     )
+    if version == "3.0.6":
+        version = f"{version} (it is the last release, alas)"
     parser.add_argument("-V", "--version", action="version", version=version)
     return parser.parse_args()
 
